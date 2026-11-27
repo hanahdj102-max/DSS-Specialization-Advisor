@@ -1,1 +1,5 @@
-index php 
+<?php require 'db.php'; ?>
+<!doctype html><html><head><meta charset="utf-8"><title>DSS</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>🎓 Speciality Decision Support System</h1><p>Student request and administrator management</p><nav><a href="index.php">Home</a><a href="student_request.php">Student request</a><a href="admin_login.php">Admin login</a></nav></header>
+<main><div class="panel"><h2>Welcome</h2><p>Students can submit a request. The administrator reviews and approves students before entering their evaluations.</p><a class="btn" href="student_request.php">Submit student request</a> <a class="btn" href="admin_login.php">Administrator area</a></div>
+<div class="panel"><h2>Decision model</h2><p>Max criterion: rating × weight.</p><p>Min criterion: (11 − rating) × weight.</p><p>Sum weighted values to calculate the speciality score.</p></div></main></body></html>
